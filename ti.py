@@ -450,26 +450,7 @@ if predict:
             """
         )
 
-        # ----------------------------------------------------
-        # CLOSED-LOOP FLOW
-        # ----------------------------------------------------
-
-        st.markdown("### Closed-Loop Action")
-
-        st.info(
-            """
-            **Current Parameters**
-            ↓
-            **Melt Pool Prediction**
-            ↓
-            **Defect Detected**
-            ↓
-            **Parameter Correction**
-            ↓
-            **Defect-Free Parameters Recommended**
-            """
-        )
-
+       
     # ========================================================
     # IF NO DEFECT IS PREDICTED
     # ========================================================
